@@ -26,4 +26,8 @@ You want to open the `Sharecord.xcodeproj` file in Xcode.
 
 After opening the project in Xcode you will find some top level folders but the one that is the most important is `Sharecord`.
 
-`Sharecord` is the main app target which we use to build and run the app. It contains all the necessary assets, configurations, and initialization code to build the app.
+`Sharecord` is the main app target which we use to build and run the app. It contains all the necessary assets, configurations, and initialization code to build the app. In there you can find the `Menu` folder.
+
+### Menu
+
+The `Menu` folder is basically the main app. In there is a normal View with basic buttons and the functions. In the `SharecordApp` App is the render for the PopOver.
