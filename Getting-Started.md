@@ -27,9 +27,3 @@ You want to open the `Sharecord.xcodeproj` file in Xcode.
 After opening the project in Xcode you will find some top level folders but the one that is the most important is `Sharecord`.
 
 `Sharecord` is the main app target which we use to build and run the app. It contains all the necessary assets, configurations, and initialization code to build the app.
-
-## Next Up
-
-### • [Code Style](./Code-Style) – _(conventions to keep up a uniform code style)_
-
-### • [Developer Docs](./Developer-Docs) – _(Swift developer documentation for CodeEdit)_
