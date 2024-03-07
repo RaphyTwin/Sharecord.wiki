@@ -20,7 +20,7 @@ First of all you need to open the directory where you cloned the repository to i
 
 You want to open the `Sharecord.xcodeproj` file in Xcode.
 
-![Sharecord.xcodeproj](images/Sharecord.xcodeproj.png)
+![Sharecord.xcodeproj](https://github.com/RaphyTwin/Sharecord/blob/d133bc951ce41b3dbaf5382ae94e50b17d68887a/images/Sharecord.xcodeproj.png)
 
 ## Project Structure
 
